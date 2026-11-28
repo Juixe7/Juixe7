@@ -1,4 +1,4 @@
-# <h1 align="center">Hi, I'm Avadh 👋</h1>
+# <h1 align="center">Hi, I'm Rahil👋</h1>
 
 <p align="center">
    • I love building stuff I'm passionate about — from low-level LSM storage engines to scalable web apps in Go, JavaScript, and React.
